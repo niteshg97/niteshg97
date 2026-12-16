@@ -15,15 +15,17 @@
 ## 📊 GitHub Contributions
 
 
+
 <p align="center">
   <a href="https://github.com/niteshg97">
     <img
-      src="https://ghchart.rshah.org/niteshg97"
+      src="https://gh-heat.anishroy.com/api/niteshg97/svg?theme=green&darkMode=true"
       alt="Nitesh Kumar's GitHub Contribution Heatmap"
       width="100%"
     />
   </a>
 </p>
+
 
 
 <p align="center">
@@ -55,6 +57,7 @@
 
 
 ![Profile Views](https://komarev.com/ghpvc/?username=niteshg97&label=PROFILE+VIEWS&color=0e75b6&style=flat-square)
+
 
 
 
