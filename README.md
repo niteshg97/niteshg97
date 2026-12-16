@@ -1,17 +1,33 @@
-<h2>
-  <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/>
-  नमस्ते (Namaste) 🙏🏻, I'm <b>Nitesh Kumar</b>!
- 
-</h2>
 
-<img align="right" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="160">
+<h1 align="center">Hi, I'm Nitesh Kumar 👋</h1>
 
-<p>
-  <em>
-    Machine Learning & Software Engineer • AI/ML • Scientific Computing
+<h3 align="center">
+  Machine Learning | Scientific Computing
+</h3>
 
-    Building reliable and efficient software and machine learning systems, with interests in model development, optimization, scalable computing, and real-world deployment.
-  </em>
+<p align="center">
+  Building practical machine learning systems, developing algorithms,
+  and exploring efficient inference and hardware-aware ML deployment.
+</p>
+
+---
+
+## 📊 GitHub Contributions
+
+
+<p align="center">
+  <a href="https://github.com/niteshg97">
+    <img
+      src="https://ghchart.rshah.org/niteshg97"
+      alt="Nitesh Kumar's GitHub Contribution Heatmap"
+      width="100%"
+    />
+  </a>
+</p>
+
+
+<p align="center">
+  <i>Consistent learning, building, and contributing to open source.</i>
 </p>
 
 ---
@@ -22,13 +38,13 @@
     <img src="https://skillicons.dev/icons?i=python,cpp,c,matlab,java,pytorch,tensorflow,opencv,ros,linux,ubuntu,bash,docker,git,github,latex,arduino,raspberrypi,workers,postman&perline=12" />
   </a>
 </p>
-
 <p>
 <img align="right" src="https://github.com/user-attachments/assets/fddcdbcd-5ea2-4416-9f59-ca7fd9394aca" width="80">
 <br><br>
 </p>
 
 ---
+
 ### 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nitesh_Kumar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nitesh-kumar-68a698275/)
@@ -39,6 +55,8 @@
 
 
 ![Profile Views](https://komarev.com/ghpvc/?username=niteshg97&label=PROFILE+VIEWS&color=0e75b6&style=flat-square)
+
+
 
 
 
