@@ -38,5 +38,7 @@
 [![Zenodo](https://img.shields.io/badge/Research-Zenodo-1682D4?style=flat-square&logo=zenodo&logoColor=white)](https://zenodo.org/records/22910536)
 
 
+![Profile Views](https://komarev.com/ghpvc/?username=niteshg97&label=PROFILE+VIEWS&color=0e75b6&style=flat-square)
+
 
 
