@@ -26,6 +26,17 @@
 </p>
 
 
+## 📊 Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=niteshg97&theme=transparent" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=niteshg97&theme=transparent&hide_border=true" />
+</p>
+
+
 
 <p align="center">
   <i>Consistent learning, building, and contributing to open source.</i>
