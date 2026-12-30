@@ -10,22 +10,6 @@
 </p>
 
 ---
-
-## 📊 GitHub Contributions
-
-
-
-<p align="center">
-  <a href="https://github.com/niteshg97">
-    <img
-      src="https://gh-heat.anishroy.com/api/niteshg97/svg?theme=green&darkMode=true"
-      alt="Nitesh Kumar's GitHub Contribution Heatmap"
-      width="100%"
-    />
-  </a>
-</p>
-
-
 ## 📊 Stats
 
 <p align="center">
