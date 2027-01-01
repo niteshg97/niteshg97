@@ -10,15 +10,20 @@
 </p>
 
 ---
-## 📊 Stats
+## GitHub at a glance
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=niteshg97&theme=transparent" height="180" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=niteshg97&theme=transparent&hide_border=true" />
-</p>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=niteshg97&theme=github_dark" alt="Nitesh's GitHub profile summary" />
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=niteshg97&theme=github_dark" alt="GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=niteshg97&theme=github_dark" alt="Repos per language" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Tannuuuu&theme=github_dark" alt="Most commit language" />
+
+<img src="https://streak-stats.demolab.com?user=niteshg97&hide_border=true&background=00000000&ring=7C6FF6&fire=7C6FF6&currStreakLabel=7C6FF6&sideLabels=8B949E&dates=8B949E&currStreakNum=8B949E&sideNums=8B949E&stroke=30363D" alt="GitHub streak" />
+
+</div>
+
 
 
 
